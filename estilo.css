@@ -24,6 +24,9 @@ p{
     display: flex;
 
 }
+#especiales:hover {
+    background-color: aqua;
+}
 
 .estrella{
 width: 45%;
