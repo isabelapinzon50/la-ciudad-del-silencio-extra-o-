@@ -1,17 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
+
 body{
-    background-color: #5c5a70;
+    background-color: #b6b5e1;
+    font-family: "Bitcount Grid Double", system-ui;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
 }
 
 p{
-   color: #d07f8c; 
+   color: #360245; 
 }
 
 #especiales{
     background-color: #e46a53;
-    width: 50vw;
+    border: solid #f0098c 50px;
+    width: 70vw;
+    display: flex;
 
 }
 
 .estrella{
-width: 50vw;
+width: 45%;
 }
