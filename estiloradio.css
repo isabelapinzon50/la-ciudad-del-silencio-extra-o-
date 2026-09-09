@@ -1,0 +1,30 @@
+body{
+    background-image: url(assets/IMG_2536.jpeg);
+}
+
+a, a:active {
+    color: darkviolet;
+    font-size: 2em;
+}
+a:visited {
+    color: deeppink;
+
+}
+
+a:hover {
+    color: aqua;
+}
+
+#video {
+    width: 50vw;
+    height: 50vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+
+}
+#enlace {
+    position: fixed;
+    left: 1vw;
+    bottom: 10vh;
+}
