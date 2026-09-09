@@ -4,17 +4,24 @@ body{
     background-color: #b6b5e1;
     font-family: "Bitcount Grid Double", system-ui;
   font-optical-sizing: auto;
-  font-weight: <weight>;
+ /* font-weight: <weight>;*/
   font-style: normal;
   font-variation-settings:
     "slnt" 0,
     "CRSV" 0.5,
     "ELSH" 0,
     "ELXP" 0;
+
+animation-name: cambiocolor;
+animation-duration: 5s;
+animation-iteration-count: infinite;
 }
 
 p{
    color: #350243; 
+   animation-name: cambiarborde;
+   animation-duration: 3s;
+   animation-iteration-count: infinite;
 }
 
 #especiales{
@@ -27,7 +34,24 @@ p{
 #especiales:hover {
     background-color: aqua;
 }
-
+@keyframes cambiocolor {
+    0% {background-color: greenyellow;}
+    25% {background-color: lightcoral;}
+    50% {background-color: darkviolet;}
+    75% {background-color: navy;}
+    100% {background-color: red;}
+}
+@keyframes cambiarborde {
+    0% {border: darkorange; font-size: 1em;}
+    50% {border: lightgreen; font-size: 2em;}
+    100% {border: darkblue; font-size: 4em;}
+}
+/* estilo segn la medida de la pantalla*/
+@media (mix-widht: 1000px) {
+#especiales {
+    height: fit-content;
+}
+}
 .estrella{
 width: 45%;
 }
